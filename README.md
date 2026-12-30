@@ -1,10 +1,12 @@
-# Hola, soy Alejandro 👋
+<a href="https://loreenzo02.github.io"><img src="assets/chat-es.svg" width="100%" alt="Alejandro Lorenzo, desarrollador full stack e IA en Madrid. Hago software para seguros y sanidad, sistemas RAG, agentes y bots de WhatsApp."></a>
+
+# Hola, soy Alejandro
 
 *[English below](#hi-im-alejandro)*
 
 Desarrollador full stack en Madrid y máster en Inteligencia Artificial. Trabajo en Delonia con Java, Spring Boot y React para seguros y sanidad, y también creo sistemas RAG y agentes.
 
-**[Ver mi portfolio](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzoocana)
+**[Hazle preguntas a mi portfolio](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzoocana)
 
 ### Proyectos
 
@@ -20,11 +22,13 @@ Desarrollador full stack en Madrid y máster en Inteligencia Artificial. Trabajo
 
 ---
 
+<a href="https://loreenzo02.github.io"><img src="assets/chat-en.svg" width="100%" alt="Alejandro Lorenzo, full stack and AI developer in Madrid. I build software for insurance and healthcare, RAG systems, agents and WhatsApp bots."></a>
+
 # Hi, I'm Alejandro
 
 Full stack developer in Madrid with a master's degree in Artificial Intelligence. At Delonia I work with Java, Spring Boot and React for insurance and healthcare, and I also build RAG systems and agents.
 
-**[See my portfolio](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzoocana)
+**[Ask my portfolio a question](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzoocana)
 
 ### Projects
 
