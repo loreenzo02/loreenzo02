@@ -6,7 +6,7 @@
 
 Desarrollador full stack en Madrid y máster en Inteligencia Artificial. Trabajo en Delonia con Java, Spring Boot y React para seguros y sanidad, y también creo sistemas RAG y agentes.
 
-**[Hazle preguntas a mi portfolio](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzoocana)
+**[Hazle preguntas a mi portfolio](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzooca%C3%B1a)
 
 ### Proyectos
 
@@ -28,7 +28,7 @@ Desarrollador full stack en Madrid y máster en Inteligencia Artificial. Trabajo
 
 Full stack developer in Madrid with a master's degree in Artificial Intelligence. At Delonia I work with Java, Spring Boot and React for insurance and healthcare, and I also build RAG systems and agents.
 
-**[Ask my portfolio a question](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzoocana)
+**[Ask my portfolio a question](https://loreenzo02.github.io)** · [LinkedIn](https://www.linkedin.com/in/alejandrolorenzooca%C3%B1a)
 
 ### Projects
 
